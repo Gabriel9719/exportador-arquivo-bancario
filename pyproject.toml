@@ -1,0 +1,10 @@
+[project]
+name = "arquivo-bancario"
+version = "1.0.0"
+description = "Geração e conferência de arquivos bancários de largura fixa a partir de layout declarativo"
+authors = [{ name = "Gabriel Antônio Ribeiro" }]
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

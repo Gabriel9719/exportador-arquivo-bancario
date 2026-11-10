@@ -1,0 +1,37 @@
+{
+  "nome": "ALFA-200 v1 (layout fictício de remessa de pagamentos)",
+  "tamanho_linha": 200,
+  "registros": {
+    "header": [
+      {"campo": "tipo_registro",     "inicio": 1,   "tamanho": 1,   "tipo": "N", "fixo": "0"},
+      {"campo": "codigo_convenio",   "inicio": 2,   "tamanho": 10,  "tipo": "N"},
+      {"campo": "nome_empresa",      "inicio": 12,  "tamanho": 40,  "tipo": "A"},
+      {"campo": "data_geracao",      "inicio": 52,  "tamanho": 8,   "tipo": "D"},
+      {"campo": "sequencial_arquivo","inicio": 60,  "tamanho": 6,   "tipo": "N"},
+      {"campo": "brancos",           "inicio": 66,  "tamanho": 129, "tipo": "A", "fixo": ""},
+      {"campo": "seq_registro",      "inicio": 195, "tamanho": 6,   "tipo": "N"}
+    ],
+    "detalhe": [
+      {"campo": "tipo_registro",     "inicio": 1,   "tamanho": 1,   "tipo": "N", "fixo": "1"},
+      {"campo": "num_documento",     "inicio": 2,   "tamanho": 15,  "tipo": "A"},
+      {"campo": "cpf_cnpj",          "inicio": 17,  "tamanho": 14,  "tipo": "N"},
+      {"campo": "nome_favorecido",   "inicio": 31,  "tamanho": 30,  "tipo": "A"},
+      {"campo": "banco",             "inicio": 61,  "tamanho": 3,   "tipo": "N"},
+      {"campo": "agencia",           "inicio": 64,  "tamanho": 5,   "tipo": "N"},
+      {"campo": "conta",             "inicio": 69,  "tamanho": 12,  "tipo": "N"},
+      {"campo": "dv_conta",          "inicio": 81,  "tamanho": 1,   "tipo": "A"},
+      {"campo": "data_pagamento",    "inicio": 82,  "tamanho": 8,   "tipo": "D"},
+      {"campo": "valor",             "inicio": 90,  "tamanho": 15,  "tipo": "V", "decimais": 2},
+      {"campo": "finalidade",        "inicio": 105, "tamanho": 40,  "tipo": "A"},
+      {"campo": "brancos",           "inicio": 145, "tamanho": 50,  "tipo": "A", "fixo": ""},
+      {"campo": "seq_registro",      "inicio": 195, "tamanho": 6,   "tipo": "N"}
+    ],
+    "trailer": [
+      {"campo": "tipo_registro",     "inicio": 1,   "tamanho": 1,   "tipo": "N", "fixo": "9"},
+      {"campo": "qtd_detalhes",      "inicio": 2,   "tamanho": 6,   "tipo": "N"},
+      {"campo": "valor_total",       "inicio": 8,   "tamanho": 18,  "tipo": "V", "decimais": 2},
+      {"campo": "brancos",           "inicio": 26,  "tamanho": 169, "tipo": "A", "fixo": ""},
+      {"campo": "seq_registro",      "inicio": 195, "tamanho": 6,   "tipo": "N"}
+    ]
+  }
+}
