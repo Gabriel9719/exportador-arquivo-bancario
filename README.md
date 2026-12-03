@@ -70,4 +70,4 @@ Importe `vba/mdlRemessa.bas` em uma planilha com a aba **Pagamentos** (mesmas co
 ```
 
 ---
-Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-ant%C3%B4nio-ribeiro-017808210)
+Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-antonio-ribeiro)
